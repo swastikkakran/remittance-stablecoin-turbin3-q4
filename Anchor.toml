@@ -1,0 +1,17 @@
+[toolchain]
+anchor_version = "1.2.2"
+solana_version = "4.1.2"
+
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+remittance_stablecoin = "Fg6PaFpoGXkYsidMpWxTWqkZ5zZ8v8kKQ8s8q3uJ4f1"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npm test"
